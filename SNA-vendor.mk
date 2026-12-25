@@ -14,7 +14,6 @@ PRODUCT_COPY_FILES += \
     vendor/onn/SNA/proprietary/product/etc/sysconfig/netflix.xml:$(TARGET_COPY_OUT_PRODUCT)/etc/sysconfig/netflix.xml \
     vendor/onn/SNA/proprietary/recovery/root/system/etc/mesondisplay.cfg:$(TARGET_COPY_OUT_RECOVERY)/root/system/etc/mesondisplay.cfg \
     vendor/onn/SNA/proprietary/vendor/etc/bluetooth/rtkbt.conf:$(TARGET_COPY_OUT_VENDOR)/etc/bluetooth/rtkbt.conf \
-    vendor/onn/SNA/proprietary/vendor/etc/init/android.hardware.oemlock@1.0-service.droidlogic.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/android.hardware.oemlock@1.0-service.droidlogic.rc \
     vendor/onn/SNA/proprietary/vendor/etc/init/android.hardware.security.keymint-service.amlogic.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/android.hardware.security.keymint-service.amlogic.rc \
     vendor/onn/SNA/proprietary/vendor/etc/init/dvb.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/dvb.rc \
     vendor/onn/SNA/proprietary/vendor/etc/init/hdcp_tx22.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/hdcp_tx22.rc \
@@ -52,10 +51,8 @@ PRODUCT_PACKAGES += \
     libsecmem \
     libHwAudio_dcvdec \
     libHwAudio_dtshd \
-    android.hardware.oemlock@1.0-service.droidlogic.xml \
     android.hardware.security.keymint-service-no-rkp.amlogic.xml \
     lights_sna.xml \
     hdcp_tx22 \
-    android.hardware.oemlock@1.0-service.droidlogic \
     android.hardware.security.keymint-service.amlogic \
     lights_sna
